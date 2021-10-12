@@ -5,7 +5,8 @@ in peer A (first browser):
 ``` js
 const localConnection = new RTCPeerConnection()
  
-// an event handler which specifies a function to be called when the icecandidate event occurs on an RTCPeerConnection instance
+// an event handler which specifies a function to be called when the icecandidate 
+// event occurs on an RTCPeerConnection instance
 localConnection.onicecandidate = e =>  {
 console.log(" NEW ice candidnat!! on localconnection reprinting SDP " )
  console.log(JSON.stringify(localConnection.localDescription))
@@ -17,7 +18,8 @@ const sendChannel = localConnection.createDataChannel("sendChannel");
    sendChannel.onopen = e => console.log("open!!!!");
      sendChannel.onclose =e => console.log("closed!!!!!!");
 
-// Initiates the creation of an SDP offer for the purpose of starting a new WebRTC connection to a remote peer
+// Initiates the creation of an SDP offer for the purpose of starting a 
+// new WebRTC connection to a remote peer
 localConnection.createOffer().then(o => localConnection.setLocalDescription(o) )
 ```
 
