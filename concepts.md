@@ -1,8 +1,4 @@
-Welcome to the ghodrat wiki!
-
-## COCEPTS
-
-### WebRTC (web Real Time Communication)
+# WebRTC (web Real Time Communication)
 
 > it's a low latency API to exchange video and audio in an efficient manner
 > which will enable rich direct peer to peercommunicaton between clients
@@ -11,7 +7,7 @@ Welcome to the ghodrat wiki!
 > session information with each other (like whatsapp QR, HTTP fetch, WebSocket connection and ...)
 > and after signaling is done , 2 peers can connect together via most optimal path
 
-#### example precedure
+## example precedure
 
 - A wants to connect to B
 
@@ -25,7 +21,7 @@ Welcome to the ghodrat wiki!
 
 - connection is created
 
-### NAT (Network Address Translation)
+# NAT (Network Address Translation)
 
 > almost every device on internet is behind a NAT, means your are using a router (gateway)
 > and your router's IP will communicate with world-wide-web, means first your device
@@ -37,7 +33,7 @@ Welcome to the ghodrat wiki!
 
 <p align="center"><img src="assets/nat.png" /></p>
 
-### NAT Translation Methods
+# NAT Translation Methods
 
 1. One to One NAT (Full-cone NAT)
     - packets to external <IP:Port> on the router always maps to internal <IP:Port> without exception
@@ -69,7 +65,7 @@ Welcome to the ghodrat wiki!
 
     <p align="center"><img src="assets/symetric-nat.png" /></p>
 
-### STUN (Session Traversal Utilities for NAT)
+# STUN (Session Traversal Utilities for NAT)
 
 > it's a remote server which will return your public ip address
 >
@@ -95,7 +91,7 @@ because the External Port is changed on each request.
 
     <p align="center"><img src="assets/stun-symetric-nat.png" /></p>
 
-### TURN (Traversal Using Relays around NAT)
+# TURN (Traversal Using Relays around NAT)
 
 > it's a server that just relays packets (expensive to maintain)
 
@@ -106,14 +102,14 @@ You would create a connection with a TURN server and tell all peers to send pack
 
 <p align="center"><img src="assets/turn.png" /></p>
 
-### ICE (Intercative Connectivity Establishment)
+# ICE (Intercative Connectivity Establishment)
 
 > it collects all available candidates (local IP addresses, reflexive addresses, STUN and TURN ones)
 > whcih we call it `ice candicates`
 >
 > all the collected addresses are then sent to the remote peer via SDP
 
-### SDP (Session Description Protocol)
+# SDP (Session Description Protocol)
 
 > a format that describes ice candidates, networking, media, security and other options
 >
@@ -125,7 +121,7 @@ You would create a connection with a TURN server and tell all peers to send pack
 
 <p align="center"><img src="assets/sdp.png" /></p>
 
-### Signaling
+# Signaling
 
 > a way to send SDP that we generated somehow to other party we wish communicate with
 >
