@@ -1,3 +1,5 @@
+## create connection
+
 in peer A (first browser):
 
 ``` js
@@ -59,14 +61,16 @@ const answer = // sdp offer from peer B
 localConnection.setRemoteDescription(answer)
 ```
 
-send message from A:
+## sending message
 
-``` js
-sendChannel.send("hi peer B")
-```
+- from A:
 
-send message from B:
+    ``` js
+    sendChannel.send("hi peer B")
+    ```
 
-``` js
-remoteConnection.channel.send("hi peer A")
-```
+- from B:
+
+    ``` js
+    remoteConnection.channel.send("hi peer A")
+    ```
