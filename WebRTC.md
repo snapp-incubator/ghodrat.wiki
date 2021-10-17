@@ -9,6 +9,8 @@
 
 ## resources
 
+- https://telnyx.com/resources/webrtc-servers-explained
+
 - https://webrtcforthecurious.com/
 
 - https://gabrieltanner.org/blog/broadcasting-ion-sfu
